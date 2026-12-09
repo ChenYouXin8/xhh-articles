@@ -1,0 +1,4 @@
+_publish_package/
+*.tmp
+*.log
+.drafts/
