@@ -1,0 +1,15 @@
+{
+  "title": "为什么明知道以后用不上，还要花 3 年学",
+  "body_path": "article.md",
+  "images": [],
+  "cover": "",
+  "section": "待定",
+  "tags": ["计算机专业", "2027届", "应届生就业", "AI取代", "大学教育", "秋招"],
+  "self_check_passed": false,
+  "pending_items": [
+    "封面图未定（要求 <2MB、无白边、主体居中）",
+    "配图未做（images 目录空，⑥ 处配图位已规划）",
+    "小黑盒分区待核（不确定一级分区名单，section 暂写待定）",
+    "按作者要求未推 GitHub"
+  ]
+}
