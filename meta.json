@@ -3,10 +3,8 @@
   "body_path": "article.md",
   "images": [],
   "cover": "images/cover.jpg",
-  "section": "待定",
+  "section": "校园/学习",
   "tags": ["计算机专业", "2027届", "应届生就业", "AI取代", "大学教育", "秋招"],
-  "self_check_passed": false,
-  "pending_items": [
-    "小黑盒分区待核（不确定一级分区名单，section 暂写待定）；配图按作者意思先不做，images 留空"
-  ]
+  "self_check_passed": true,
+  "pending_items": []
 }
