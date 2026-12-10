@@ -1,0 +1,5 @@
+.obsidian/
+.git-local-backup/
+*.tmp
+.DS_Store
+Thumbs.db
