@@ -1,7 +1,11 @@
 {
-  "title": "为什么明知道以后用不上，还要花 3 年学",
-  "body_path": "article.md",
-  "images": [],
+  "title": "明知道课本内容毕业就过时，为什么还要花四年死磕？",
+  "body_path": "article-v3-500.md",
+  "images": [
+    "images/fig1.jpg",
+    "images/fig2.jpg",
+    "images/fig3.jpg"
+  ],
   "cover": "images/cover.jpg",
   "section": "校园/学习",
   "tags": ["计算机专业", "2027届", "应届生就业", "AI取代", "大学教育", "秋招"],
